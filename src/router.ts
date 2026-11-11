@@ -11,6 +11,7 @@ const routes: RouteRecordRaw[] = [
   { path: '/login', component: () => import('./pages/LoginPage.vue') },
   { path: '/register', component: () => import('./pages/RegistrationPage.vue') },
   { path: '/reset-password', component: () => import('./pages/ResetPasswordPage.vue') },
+  { path: '/field-log', component: () => import('./pages/FieldLogPage.vue'), meta: { title: 'Field Log · Smart Agriculture' } },
   { path: '/privacy', component: () => import('./pages/PrivacyPage.vue'), meta: { title: 'Privacy policy · Smart Agriculture' } },
   { path: '/onboarding', component: () => import('./pages/OnboardingPage.vue') },
   { path: '/dashboard', component: () => import('./pages/DashboardPage.vue') },

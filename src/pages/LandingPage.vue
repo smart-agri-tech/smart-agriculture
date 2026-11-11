@@ -88,6 +88,11 @@ const features = [
           <p class="text-gray-500 text-sm">{{ f.desc }}</p>
         </div>
       </div>
+      <p class="text-center mt-10">
+        <RouterLink to="/field-log" class="inline-flex items-center gap-2 border border-gray-300 bg-white text-gray-800 px-6 py-3 rounded-full text-sm font-medium hover:bg-gray-50 transition-colors">
+          <span class="w-2 h-2 rounded-full bg-[#84A12D]" /> New: Field Log, the field notebook you fill in by voice <span aria-hidden="true">→</span>
+        </RouterLink>
+      </p>
     </section>
 
     <!-- About -->

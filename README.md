@@ -16,6 +16,9 @@ VITE_SUPABASE_URL=https://<project>.supabase.co
 VITE_SUPABASE_ANON_KEY=sb_publishable_...
 # Turns /check on in production builds (it is always on in dev).
 VITE_COMPLIANCE_CHECK_ENABLED=false
+# /field-log page: the Telegram bot link (its button is hidden when unset) and the console URL.
+VITE_FIELD_LOG_BOT_URL=https://t.me/<bot_username>
+VITE_FIELD_LOG_APP_URL=https://app.smart-agriculture.tech
 ```
 
 `VITE_*` values are compiled into the browser bundle, so only use public keys here (never the Supabase secret key).
@@ -39,6 +42,7 @@ VITE_COMPLIANCE_CHECK_ENABLED=false
 - `src/components/` — shared pieces (`check/` for the compliance check, `dashboard/` for the dashboard and charts)
 - `src/lib/compliance/` — pure rules engine and `.ics` builder for the Farm Compliance Check
 - `src/data/farm.ts` — demo data shown on the dashboard
+- `src/pages/FieldLogPage.vue`, `src/i18n/fieldLog.ts` — product page of the voice field log (`/field-log`, EN/CA/ES). The product itself lives in `field-log-app` (console) and `field-log-api` (API and Telegram bot)
 
 ## Deploy
 
