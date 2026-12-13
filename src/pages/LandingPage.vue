@@ -33,7 +33,7 @@ const initials = (name: string) => name.split(' ').map(w => w[0]).join('');
         <nav class="hidden lg:flex items-center gap-6 text-sm text-gray-600">
           <a v-for="id in navIds" :key="id" :href="`#${id}`" class="hover:text-black transition-colors">{{ t.nav[id] }}</a>
         </nav>
-        <div class="flex items-center gap-2 sm:gap-3 min-w-0">
+        <div class="flex items-center gap-2 sm:gap-3 shrink-0">
           <LangSwitch />
           <a :href="appUrl" class="hidden sm:inline text-sm text-gray-600 hover:text-black">{{ t.login }}</a>
           <RouterLink to="/check" class="bg-black text-white text-xs sm:text-sm px-3 sm:px-5 py-2 rounded-full hover:bg-gray-800 transition-colors whitespace-nowrap">{{ t.checkBtn }}</RouterLink>
